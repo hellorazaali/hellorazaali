@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hellorazaali.vercel.app/sitemap.xml

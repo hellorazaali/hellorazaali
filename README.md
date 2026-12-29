@@ -1,42 +1,174 @@
-# Raza Ali — professional portfolio
-A dependency-free, responsive static site. Includes the final two-page CV PDF with the corrected education section. No database, server-side code, npm install, environment variables, or Vercel build step required.
+<div align="center">
 
-## Deploy on Vercel (easiest: Vercel Drop)
-1. Sign in at https://vercel.com/ (or create a personal account).
-2. Open https://vercel.com/drop and upload the provided ZIP, or drop the extracted site folder. The root index.html must be at the top level.
-3. Select the appropriate personal project/team if prompted and allow the deployment to complete.
-4. Open the generated production .vercel.app URL. Test the navigation, mobile layout, and Download CV button.
-5. In your project's **Settings > Domains**, connect a custom domain if you have one. The production URL is the one to share with employers.
+# Raza Ali
 
-Vercel Drop documentation: https://vercel.com/docs/drop
+### Senior Full-Stack Web Developer
 
-## Alternative: GitHub + Vercel (recommended for ongoing code updates)
-1. Extract the ZIP. Create a GitHub repository, e.g. raza-ali-portfolio.
-2. Upload the **contents** of the extracted folder, including index.html, assets/, work/, experience/, resume/, and vercel.json, to its root.
-3. Visit https://vercel.com/new, import the GitHub repository, and choose project name.
-4. Select **Other** as Framework Preset if needed. Root Directory: repository root. Leave build and install commands empty. Output Directory: default/root (or "."). Deploy.
-5. Future pushes to the production branch will redeploy automatically.
+**PHP & Laravel · E-commerce Engineering · Web Applications**
 
-Git integration: https://vercel.com/docs/git
+Building reliable, production-ready web solutions from business requirements to deployment.
 
-## Preview locally
-Open a terminal in the extracted website folder and run:
-  python -m http.server 8080
-Then open http://localhost:8080/. Use python3 instead of python if needed.
-Directly opening individual HTML files may not resolve directory-style URLs in all local file viewers; use the local HTTP server.
+Karachi, Pakistan · Open to onsite and remote opportunities
 
-## Files
-- index.html — landing page, summary, featured projects, practice and contact
-- work/index.html — complete project portfolio and case studies
-- experience/index.html — career timeline, education and technical toolkit
-- resume/index.html — CV previews and download
-- assets/style.css — visual system and responsive styles
-- assets/script.js — accessible mobile navigation
-- assets/documents/Raza_Ali_Professional_CV.pdf — PDF download
-- assets/images/cv-page-1.png, cv-page-2.png — résumé previews
-- assets/images/bizzmrk-preview.webp — supplied Bizzmrk project preview
-- assets/images/helskin-lifestyle.webp — supplied HELSKIN prototype imagery
-- assets/fonts — self-hosted open fonts with OFL license files
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hellorazaali/)
+[![Email](https://img.shields.io/badge/Email-Get_in_touch-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hellorazaali@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-Download_CV-0F766E?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/documents/Raza_Ali_Professional_CV.pdf)
 
-## Updating your CV
-Replace assets/documents/Raza_Ali_Professional_CV.pdf with the new PDF (same filename). Update the two CV page preview PNGs to match. Update any changed career/education facts in the HTML pages, then redeploy. No backend contact form is present; contact links use email, LinkedIn and WhatsApp. The site includes personal contact details that will become public when deployed, as does the downloadable CV.
+</div>
+
+---
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h2>6+</h2>
+      <strong>Years of professional experience</strong>
+    </td>
+    <td align="center" width="34%">
+      <h2>100+</h2>
+      <strong>Web projects worked on</strong>
+    </td>
+    <td align="center" width="33%">
+      <h2>4</h2>
+      <strong>Developers led or mentored</strong>
+    </td>
+  </tr>
+</table>
+
+## About me
+
+I'm a full-stack developer focused on **PHP/Laravel applications, e-commerce platforms, database-backed workflows and custom content management systems**.
+
+My professional experience spans agency development, client-facing project delivery and independent digital products. I work across the development lifecycle: understanding business requirements, implementing features, integrating APIs, troubleshooting production issues and maintaining deployed systems.
+
+I also use AI-assisted development tools to accelerate implementation, with code inspection, debugging and functional verification as part of my workflow.
+
+## Technical expertise
+
+**Backend & databases**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-334155?style=flat-square)
+
+**Frontend & e-commerce**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-166534?style=flat-square&logo=greensock&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
+![Liquid](https://img.shields.io/badge/Liquid-334155?style=flat-square)
+
+**Development & production**
+
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
+![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
+![Search Console](https://img.shields.io/badge/Search_Console-4285F4?style=flat-square&logo=google&logoColor=white)
+![Meta Pixel](https://img.shields.io/badge/Meta_Pixel-0866FF?style=flat-square&logo=meta&logoColor=white)
+
+Additional project experience: React and AWS. Integrations include payment systems, external APIs, analytics and conversion tracking.
+
+## Selected engineering projects
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h3><a href="https://bizzmrk.com/">Bizzmrk</a></h3>
+      <p><strong>Custom bilingual business platform</strong></p>
+      <p>PHP · MySQL · JavaScript · Custom CMS</p>
+      <ul>
+        <li>English/Arabic website with case studies and lead administration.</li>
+        <li>66 registered API route patterns and a 20-table database schema.</li>
+        <li>Consultation scheduling with server-side validation, locking and transactional rechecks to prevent double bookings.</li>
+        <li>Session authentication, role checks, CSRF protection and an email outbox with retry logic.</li>
+      </ul>
+      <p><a href="https://bizzmrk.com/">View live project ↗</a></p>
+    </td>
+    <td valign="top" width="50%">
+      <h3><a href="https://zorroes.com/">Zorroes</a></h3>
+      <p><strong>Custom e-commerce platform</strong></p>
+      <p>PHP · MySQL · JavaScript · Technical SEO</p>
+      <ul>
+        <li>Rebuilt a previously compromised WordPress storefront in custom PHP.</li>
+        <li>Product catalog, wishlist, cart, checkout and customer accounts.</li>
+        <li>Order tracking and e-commerce analytics integration.</li>
+        <li>Configured Search Console, Google Analytics and Meta Pixel.</li>
+      </ul>
+      <p><a href="https://zorroes.com/">View live project ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3><a href="https://helskin.com/">HELSKIN</a></h3>
+      <p><strong>Shopify e-commerce storefront</strong></p>
+      <p>Shopify Dawn · Liquid · JavaScript</p>
+      <ul>
+        <li>Adapted components from a 22-page HTML/CSS/JS prototype to Shopify Dawn.</li>
+        <li>Responsive collection and product layouts, variant selection and mobile navigation.</li>
+        <li>Reusable bulk-order inquiry section with quantity presets and WhatsApp integration.</li>
+      </ul>
+      <p><a href="https://helskin.com/">View live project ↗</a></p>
+    </td>
+    <td valign="top" width="50%">
+      <h3><a href="https://canvasbycogent.com/">Canvas by Cogent</a></h3>
+      <p><strong>Website &amp; CMS enhancements</strong></p>
+      <p>PHP · JavaScript · Custom CMS</p>
+      <ul>
+        <li>Editable privacy page within the existing CMS.</li>
+        <li>Admin theme controls and FAQ presentation.</li>
+        <li>Targeted enhancements within an established application architecture.</li>
+      </ul>
+      <p><a href="https://canvasbycogent.com/">View live project ↗</a></p>
+    </td>
+  </tr>
+</table>
+
+### More live work
+
+| Project | Industry | Website |
+| :-- | :-- | :-- |
+| Hypex Creative | Digital agency | [hypexcreative.com](https://hypexcreative.com/) |
+| Stratarent | Car rental & chauffeur services | [stratarent.com](https://stratarent.com/home) |
+| CloudCentric365 | Cloud services | [cloudcentric365.com](https://cloudcentric365.com/) |
+| Traventure | Travel & tourism | [traventure.com](https://traventure.com/) |
+| Delta Blazers | E-commerce | [deltablazersdispo.com](https://deltablazersdispo.com/) |
+| USA Leather Jacket | E-commerce | [usaleatherjacket.com](https://usaleatherjacket.com/) |
+
+## Professional experience
+
+| Role | Organization | Period |
+| :-- | :-- | :-- |
+| **Senior Web Developer** | Hypex Creative | Dec 2024 – Present |
+| **Senior Web Developer** | Byteify | Jun 2024 – Nov 2024 |
+| **Senior Web Developer** | ROZZARIO Digital Agency | Jul 2023 – May 2024 |
+| Web Developer | Brainiac Creation | Nov 2021 – Jul 2023 |
+| Junior Web Developer | Brainiac Creation | Nov 2020 – Oct 2021 |
+| Junior Frontend Developer | TOP SDA | Mar 2020 – Oct 2020 |
+
+### How I approach engineering
+
+| Area | Approach |
+| :-- | :-- |
+| **Architecture** | Understand business requirements, existing code and data models before implementation. |
+| **Development** | Build maintainable features and integrations with attention to application logic. |
+| **AI-assisted engineering** | Use Claude Code, Cursor, GitHub Copilot and ChatGPT with repository context; inspect and test generated changes. |
+| **Production quality** | Troubleshoot defects, validate responsive behavior and consider security, performance, technical SEO and deployment. |
+| **Team delivery** | Mentor developers, communicate technical trade-offs and work with clients to clarify project scope. |
+
+## Let's connect
+
+I'm interested in senior full-stack development opportunities, particularly roles involving **PHP/Laravel, custom web applications, e-commerce and production engineering**.
+
+- **Location:** Karachi, Pakistan — onsite or remote
+- **Email:** [hellorazaali@gmail.com](mailto:hellorazaali@gmail.com)
+- **LinkedIn:** [linkedin.com/in/hellorazaali](https://www.linkedin.com/in/hellorazaali/)
+- **Resume:** [Download professional CV](./assets/documents/Raza_Ali_Professional_CV.pdf)
+
+---
+
+<div align="center">
+  <strong>Raza Ali</strong> · Senior Full-Stack Web Developer
+</div>
